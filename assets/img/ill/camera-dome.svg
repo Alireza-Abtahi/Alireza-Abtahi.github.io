@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="dBase" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a5b74"/><stop offset="1" stop-color="#141d2b"/>
+    </linearGradient>
+    <linearGradient id="dDome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e0f2fe" stop-opacity=".95"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".55"/>
+    </linearGradient>
+    <filter id="dSh" x="-20%" y="-30%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b1b2e" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="252" rx="110" ry="13" fill="#0b1b2e" opacity=".08"/>
+  <rect x="110" y="88" width="180" height="40" rx="16" fill="url(#dBase)" filter="url(#dSh)"/>
+  <circle cx="132" cy="108" r="5" fill="#94a3b8" opacity=".6"/>
+  <circle cx="268" cy="108" r="5" fill="#94a3b8" opacity=".6"/>
+  <path d="M124 128 h152 a 76 76 0 0 1 -152 0 z" fill="url(#dDome)" stroke="#94a3b8" stroke-width="3"/>
+  <circle cx="200" cy="166" r="26" fill="#0f172a"/>
+  <circle cx="200" cy="166" r="14" fill="#0ea5e9"/>
+  <circle cx="194" cy="159" r="4.5" fill="#fff" opacity=".75"/>
+  <path d="M150 142 a 62 62 0 0 1 28 -16" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+  <circle cx="240" cy="140" r="3" fill="#f87171"/>
+  <circle cx="160" cy="140" r="3" fill="#f87171"/>
+</svg>

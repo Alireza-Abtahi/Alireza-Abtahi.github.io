@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="psBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#40516b"/><stop offset="1" stop-color="#141d2b"/>
+    </linearGradient>
+    <filter id="psSh" x="-20%" y="-40%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b1b2e" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="242" rx="160" ry="13" fill="#0b1b2e" opacity=".08"/>
+  <g stroke="#0aa6a6" stroke-width="4" stroke-linecap="round" opacity=".7">
+    <path d="M70 90 v16 M56 106 l8 10 M84 106 l-8 10"/>
+    <path d="M330 90 v16 M316 106 l8 10 M344 106 l-8 10"/>
+  </g>
+  <rect x="40" y="124" width="320" height="92" rx="14" fill="url(#psBody)" filter="url(#psSh)"/>
+  <rect x="40" y="124" width="320" height="14" rx="7" fill="#ffffff" opacity=".07"/>
+  <g fill="#0b1220" stroke="#5b6b82" stroke-width="2">
+    <rect x="58" y="160" width="26" height="26" rx="4"/><rect x="90" y="160" width="26" height="26" rx="4"/>
+    <rect x="122" y="160" width="26" height="26" rx="4"/><rect x="154" y="160" width="26" height="26" rx="4"/>
+    <rect x="186" y="160" width="26" height="26" rx="4"/><rect x="218" y="160" width="26" height="26" rx="4"/>
+    <rect x="250" y="160" width="26" height="26" rx="4"/>
+  </g>
+  <g fill="#f6a723">
+    <circle cx="64" cy="152" r="2.6"/><circle cx="96" cy="152" r="2.6"/><circle cx="128" cy="152" r="2.6"/><circle cx="160" cy="152" r="2.6"/>
+    <circle cx="192" cy="152" r="2.6"/><circle cx="224" cy="152" r="2.6"/><circle cx="256" cy="152" r="2.6"/>
+  </g>
+  <circle cx="322" cy="168" r="22" fill="#f6a723"/>
+  <path d="M325 155 l-11 16 h8 l-4.5 15 13.5 -19.5 h-8 z" fill="#fff"/>
+</svg>
