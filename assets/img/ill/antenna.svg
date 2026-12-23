@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="gDish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1f5f9"/><stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <filter id="gSh" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b1b2e" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="248" rx="110" ry="13" fill="#0b1b2e" opacity=".08"/>
+  <circle cx="200" cy="132" r="82" fill="url(#gDish)" stroke="#cbd5e1" stroke-width="3" filter="url(#gSh)"/>
+  <circle cx="200" cy="132" r="62" fill="none" stroke="#94a3b8" opacity=".35" stroke-width="3"/>
+  <circle cx="200" cy="132" r="42" fill="none" stroke="#94a3b8" opacity=".35" stroke-width="3"/>
+  <rect x="188" y="196" width="24" height="46" rx="7" fill="#334155"/>
+  <circle cx="200" cy="132" r="12" fill="#0aa6a6"/>
+  <path d="M176 112 a 34 34 0 0 1 48 0" stroke="#0aa6a6" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</svg>

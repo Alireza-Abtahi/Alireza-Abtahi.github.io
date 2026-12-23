@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="sBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#40516b"/><stop offset="1" stop-color="#141d2b"/>
+    </linearGradient>
+    <filter id="sSh" x="-20%" y="-40%" width="140%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b1b2e" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="232" rx="160" ry="13" fill="#0b1b2e" opacity=".08"/>
+  <rect x="40" y="112" width="320" height="88" rx="14" fill="url(#sBody)" filter="url(#sSh)"/>
+  <rect x="40" y="112" width="320" height="14" rx="7" fill="#ffffff" opacity=".07"/>
+  <g fill="#0b1220" stroke="#5b6b82" stroke-width="2">
+    <rect x="58" y="148" width="26" height="24" rx="4"/><rect x="90" y="148" width="26" height="24" rx="4"/>
+    <rect x="122" y="148" width="26" height="24" rx="4"/><rect x="154" y="148" width="26" height="24" rx="4"/>
+    <rect x="186" y="148" width="26" height="24" rx="4"/><rect x="218" y="148" width="26" height="24" rx="4"/>
+    <rect x="250" y="148" width="26" height="24" rx="4"/><rect x="282" y="148" width="26" height="24" rx="4"/>
+  </g>
+  <g fill="#22c55e">
+    <circle cx="64" cy="140" r="2.6"/><circle cx="96" cy="140" r="2.6"/><circle cx="128" cy="140" r="2.6"/><circle cx="160" cy="140" r="2.6"/>
+    <circle cx="192" cy="140" r="2.6"/><circle cx="224" cy="140" r="2.6"/><circle cx="256" cy="140" r="2.6"/><circle cx="288" cy="140" r="2.6"/>
+  </g>
+  <circle cx="334" cy="156" r="18" fill="#0aa6a6"/>
+  <path d="M336 146 l-9 13 h6.5 l-3.5 12 11 -16 h-6.5 z" fill="#fff"/>
+</svg>

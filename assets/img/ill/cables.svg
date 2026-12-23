@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="cPlug" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e8f0"/><stop offset="1" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="cPlug2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f766e"/><stop offset="1" stop-color="#0aa6a6"/>
+    </linearGradient>
+    <filter id="cSh" x="-30%" y="-40%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0b1b2e" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <ellipse cx="200" cy="248" rx="150" ry="13" fill="#0b1b2e" opacity=".08"/>
+  <path d="M100 176 C 120 250, 280 250, 300 176" stroke="#1e293b" stroke-width="14" stroke-linecap="round"/>
+  <path d="M100 176 C 120 250, 280 250, 300 176" stroke="#0aa6a6" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" opacity=".9"/>
+  <g filter="url(#cSh)">
+    <rect x="52" y="106" width="96" height="82" rx="12" fill="url(#cPlug)" transform="rotate(-14 100 147)"/>
+    <rect x="252" y="106" width="96" height="82" rx="12" fill="url(#cPlug2)" transform="rotate(14 300 147)"/>
+  </g>
+  <g fill="#0f172a">
+    <rect x="18" y="132" width="10" height="7" rx="1.5" transform="rotate(-14 100 147)"/>
+    <rect x="16" y="147" width="12" height="7" rx="1.5" transform="rotate(-14 100 147)"/>
+    <rect x="18" y="162" width="10" height="7" rx="1.5" transform="rotate(-14 100 147)"/>
+    <rect x="372" y="132" width="10" height="7" rx="1.5" transform="rotate(14 300 147)"/>
+    <rect x="372" y="147" width="12" height="7" rx="1.5" transform="rotate(14 300 147)"/>
+    <rect x="372" y="162" width="10" height="7" rx="1.5" transform="rotate(14 300 147)"/>
+  </g>
+  <path d="M124 184 C 136 206, 174 218, 200 218 C 226 218, 264 206, 276 184" stroke="#f6a723" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+  <circle cx="200" cy="218" r="5" fill="#f6a723" opacity=".9"/>
+</svg>

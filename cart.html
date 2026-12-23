@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سبد خرید | MikroHub</title>
+  <meta name="description" content="سبد خرید و ثبت سفارش MikroHub؛ قیمت محصولات در صفحه هر کالا درج می‌شود و قیمت اقلام استعلامی پس از بررسی سفارش اعلام می‌شود.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <script src="assets/js/vibe.js?v=1"></script>
+  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/auth.css?v=10">
+</head>
+<body data-page="cart">
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html" aria-label="صفحه اصلی">
+        <span class="logo-mark">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M32 18 L18 42 M32 18 L46 42 M18 42 H46" stroke="currentColor" stroke-width="2.5" opacity=".6"/>
+            <circle cx="32" cy="18" r="6" fill="currentColor"/><circle cx="18" cy="42" r="6" fill="currentColor"/><circle cx="46" cy="42" r="6" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-name" data-site-name>MikroHub</span>
+          <span class="logo-sub">تجهیزات شبکه و نظارت تصویری</span>
+        </span>
+      </a>
+      <nav class="nav" id="mainNav" aria-label="منوی اصلی">
+        <a href="index.html" data-nav="home">خانه</a>
+        <a href="shop.html" data-nav="shop">محصولات</a>
+        <a href="about.html" data-nav="about">درباره ما</a>
+        <a href="contact.html" data-nav="contact">تماس و سفارش</a>
+        <a href="login.html" data-nav="login">ورود</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:09995077327" data-phone-link>
+          <span class="hp-txt">
+            <span class="hp-label">مشاوره و سفارش</span>
+            <span class="hp-num" data-phone-text>۰۹۹۹ ۵۰۷ ۷۳۲۷</span>
+          </span>
+        </a>
+        <a class="btn btn-primary btn-sm header-cta" href="shop.html">مشاهده محصولات</a>
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="باز و بسته کردن منو" aria-expanded="false">
+          <span class="mb-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <div class="crumbs"><a href="index.html">خانه</a><span class="sep">/</span><span>سبد خرید</span></div>
+        <h1>سبد خرید و ثبت سفارش</h1>
+        <p>محصولات انتخابی خود را بررسی کنید و پس از ورود با شماره موبایل، سفارش را ثبت کنید.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:36px">
+      <div class="wrap cart-wrap" id="cartRoot">
+        <div class="form-msg" id="cartMsg" hidden></div>
+
+        <div class="auth-card order-success" id="cartSuccess" hidden>
+          <h2>سفارش شما ثبت شد</h2>
+          <p class="auth-sub">شماره پیگیری سفارش: <strong id="successOrderNo" dir="ltr"></strong></p>
+          <p class="order-success-text">همکاران ما سفارش را بررسی می‌کنند و برای تأیید موجودی و اعلام قیمت اقلام استعلامی با شما تماس می‌گیرند. وضعیت سفارش را هر زمان از بخش «حساب من» پیگیری کنید.</p>
+          <div class="auth-actions">
+            <a class="btn btn-primary" href="account.html#orders">پیگیری سفارش‌ها</a>
+            <a class="btn btn-outline" href="shop.html">ادامه خرید</a>
+          </div>
+        </div>
+
+        <div id="cartMain">
+          <div class="auth-card">
+            <div class="cart-head">
+              <h2>اقلام سبد خرید <span id="cartCountText"></span></h2>
+              <button type="button" class="mini-btn danger" id="clearCartBtn" hidden>خالی‌کردن سبد</button>
+            </div>
+            <div id="cartItems"></div>
+            <div class="cart-total" id="cartTotal" hidden></div>
+            <div class="empty-state" id="cartEmpty" hidden>
+              <strong>سبد خرید شما خالی است</strong>
+              محصولی انتخاب کنید و به سبد اضافه کنید.
+              <div style="margin-top:14px"><a class="btn btn-primary btn-sm" href="shop.html">مشاهده محصولات</a></div>
+            </div>
+          </div>
+
+          <div class="auth-card" id="cartLoginBox" hidden>
+            <h2>برای ثبت سفارش وارد شوید</h2>
+            <p class="auth-sub">با شماره موبایل خود وارد یا ثبت‌نام کنید؛ اقلام سبد خرید شما بعد از ورود حفظ می‌شود.</p>
+            <div class="auth-actions">
+              <a class="btn btn-primary" id="cartLoginLink" href="login.html?next=cart.html">ورود / ثبت‌نام با شماره موبایل</a>
+            </div>
+          </div>
+
+          <div class="auth-card" id="checkoutCard" hidden>
+            <h2>ثبت سفارش</h2>
+            <p class="auth-sub">قیمت‌های درج‌شده مبنای ثبت سفارش است؛ برای اقلام «استعلام قیمت»، کارشناسان ما پس از ثبت سفارش قیمت و موجودی را اعلام می‌کنند.</p>
+            <form id="checkoutForm" class="quick-form" novalidate>
+              <div class="field" id="savedAddrField" hidden>
+                <label for="coAddressSelect">آدرس تحویل</label>
+                <select id="coAddressSelect"></select>
+              </div>
+              <div id="newAddrFields">
+                <div class="field-row">
+                  <div class="field">
+                    <label for="coName">نام گیرنده</label>
+                    <input id="coName" type="text" autocomplete="name" placeholder="مثلاً: علی رضایی">
+                  </div>
+                  <div class="field">
+                    <label for="coPhone">موبایل گیرنده</label>
+                    <input id="coPhone" type="tel" dir="ltr" style="text-align:right" autocomplete="tel" placeholder="0912…">
+                  </div>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="coProvince">استان</label>
+                    <input id="coProvince" type="text" autocomplete="address-level1" placeholder="مثلاً: تهران">
+                  </div>
+                  <div class="field">
+                    <label for="coCity">شهر</label>
+                    <input id="coCity" type="text" autocomplete="address-level2" placeholder="مثلاً: تهران">
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="coAddress">نشانی کامل</label>
+                  <textarea id="coAddress" rows="3" autocomplete="street-address" placeholder="خیابان، کوچه، پلاک، واحد"></textarea>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="coPostal">کد پستی (اختیاری)</label>
+                    <input id="coPostal" type="text" dir="ltr" inputmode="numeric" maxlength="10" placeholder="۱۰ رقم">
+                  </div>
+                  <div class="field">
+                    <label for="coLabel">عنوان آدرس (اختیاری)</label>
+                    <input id="coLabel" type="text" placeholder="خانه، شرکت، ...">
+                  </div>
+                </div>
+                <label class="check-line"><input type="checkbox" id="coSave" checked> این آدرس در حساب من ذخیره شود</label>
+              </div>
+              <div class="field">
+                <label for="coNote">توضیحات سفارش (اختیاری)</label>
+                <textarea id="coNote" rows="2" placeholder="مثلاً ساعت تحویل یا توضیح خاص"></textarea>
+              </div>
+              <div class="form-msg" id="checkoutMsg" hidden></div>
+              <button class="btn btn-primary" type="submit" id="checkoutBtn">ثبت سفارش</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html">
+            <span class="logo-mark">
+              <svg width="26" height="26" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <path d="M32 18 L18 42 M32 18 L46 42 M18 42 H46" stroke="currentColor" stroke-width="2.5" opacity=".6"/>
+                <circle cx="32" cy="18" r="6" fill="currentColor"/><circle cx="18" cy="42" r="6" fill="currentColor"/><circle cx="46" cy="42" r="6" fill="currentColor"/>
+              </svg>
+            </span>
+            <span class="logo-text">
+              <span class="logo-name" data-site-name>MikroHub</span>
+              <span class="logo-sub">تجهیزات شبکه و نظارت تصویری</span>
+            </span>
+          </a>
+          <p>تأمین‌کننده تجهیزات شبکه و نظارت تصویری: آداپتور، تجهیزات PoE، سوئیچ HRUI و TP-Link، ماژول فیبر، کابل، مودم، روتر، آنتن میکروتیک، دوربین و NVR.</p>
+        </div>
+        <div>
+          <h4>دسترسی سریع</h4>
+          <div class="footer-links">
+            <a href="index.html">صفحه اصلی</a>
+            <a href="shop.html">همه محصولات</a>
+            <a href="cart.html">سبد خرید</a>
+            <a href="about.html">درباره ما</a>
+            <a href="contact.html">تماس و سفارش</a>
+            <a href="login.html">ورود / حساب من</a>
+          </div>
+        </div>
+        <div>
+          <h4>دسته‌بندی‌ها</h4>
+          <div class="footer-links">
+            <a href="shop.html?cat=adapters">آداپتور</a>
+            <a href="shop.html?cat=poe">تجهیزات PoE</a>
+            <a href="shop.html?cat=poe-switches">سوئیچ PoE</a>
+            <a href="shop.html?cat=switches">سوئیچ و ماژول فیبر</a>
+            <a href="shop.html?cat=cables">کابل و کانکتور</a>
+            <a href="shop.html?cat=modems">مودم</a>
+            <a href="shop.html?cat=routers">روتر</a>
+            <a href="shop.html?cat=antennas">آنتن و وایرلس</a>
+            <a href="shop.html?cat=cameras">دوربین</a>
+            <a href="shop.html?cat=nvr">NVR و هارد</a>
+          </div>
+        </div>
+        <div>
+          <h4>تماس با ما</h4>
+          <div class="footer-contact">
+            <span>تلفن: <a class="ltr" href="tel:09995077327" data-phone-link data-phone-text>۰۹۹۹ ۵۰۷ ۷۳۲۷</a></span>
+            <span data-address>ایران</span>
+            <span data-hours>شنبه تا پنجشنبه</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> <span data-site-name></span> — تمامی حقوق محفوظ است.</span>
+        <span>قیمت محصولات در کارت و صفحه هر محصول نمایش داده می‌شود؛ برای استعلام اقلام بدون قیمت تماس بگیرید.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js?v=2"></script>
+  <script src="assets/js/products.js?v=4"></script>
+  <script src="assets/js/prices.js?v=1"></script>
+  <script src="assets/js/app.js?v=5"></script>
+  <script src="assets/js/store.js?v=4"></script>
+</body>
+</html>
